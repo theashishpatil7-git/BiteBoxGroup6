@@ -25,12 +25,11 @@
 
 
         <a href="./Login.html" class="login-link"><button class="login-btn">Login</button></a>
-      </div>
 
-
-      
-
-
+        <a href="Cart.html" class="cart-link">
+        <button class="cart-btn">🛒 Cart <span class="cart-count"></span></button>
+        </a>
+        </div>
     </div>
   </nav>
 
@@ -47,10 +46,10 @@
         <p>
           Loaded with fresh vegetables and topped with delicious mozzarella cheese.
         </p>
-        <p>price : <del>299</del> <span class="price">199</span></p>
+        <p>price : <del>299</del> <span class="price">₹199</span></p>
         <div class="btn">
           <a href="./orderprocessing.html"><button class="order-btn">Order Now</button></a>
-          <button class="add-btn">Add to Card</button>
+          <button class="add-btn" onclick="addToCart(this)">Add to Card</button>
         </div>
       </div>
 
@@ -316,19 +315,14 @@
 
         </ul>
       </div>
-      <div class="contact-section">
-        <h2>Contact</h2>
-        <div class="contact-info">
-        <p>Phone No: 8765543222</p>
-        <p>Email: cgy@gmail.com </p>
-        <p>Address: xyz flat,34, Pune</p>
-        </div>
+      
       </div>
     </div>
     <hr>
 
     <p>2026 BiteBox. All Rights Reserved</p>
   </footer>
+  <script src="./JS/script.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,310 @@
+/* ========== GLOBAL ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fecea5;
+    color: #333;
+    line-height: 1.6;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ========== NAV (simple nav in Services.html) ========== */
+.navbar-container {
+    background-color: #ffffff;
+    padding: 15px 6%;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1400px;
+    /* automatically accoding to child */
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    /* background-color: red; */
+    align-items: center;
+    gap: 10px;
+    font-size: 25px;
+    font-weight: 800px;
+}
+
+.logo img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ccc;
+}
+
+.nav-link {
+    color: black;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.5s;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+    color: #e85d04
+}
+
+.login-link {
+    margin-left: 20px;
+}
+
+.login-btn {
+    background-color: #e85d04;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #c94b00;
+}
+
+/* ========== MAIN ========== */
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 40px 6% 60px;
+}
+
+/* ========== HERO SECTION ========== */
+main > section:first-child {
+    min-height: 300px;
+    background: linear-gradient(90deg, rgba(40, 20, 2, 0.65) 10%, rgba(40, 20, 6, 0.65)), url(./assets/images/banner1.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    color: white;
+    border-radius: 20px;
+    margin-bottom: 40px;
+}
+
+main > section:first-child h1 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+main > section:first-child p {
+    font-size: 20px;
+    color: yellow;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* ========== SERVICES CARDS (second section) ========== */
+main > section:nth-child(2) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+main > section:nth-child(2) > div {
+    background-color: white;
+    border-radius: 25px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+    transition: 0.3s;
+}
+
+main > section:nth-child(2) > div:hover {
+    transform: translateY(-5px);
+}
+
+main > section:nth-child(2) i {
+    font-size: 45px;
+    color: #c94b00;
+    margin-bottom: 15px;
+    display: block;
+}
+
+main > section:nth-child(2) h2 {
+    font-size: 24px;
+    color: #3b211b;
+    margin-bottom: 10px;
+}
+
+main > section:nth-child(2) p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* ========== CTA SECTION (third section) ========== */
+main > section:nth-child(3) {
+    background: linear-gradient(120deg, #f2a477, #ff9f1c);
+    border-radius: 20px;
+    padding: 45px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    color: white;
+    flex-wrap: wrap;
+}
+
+main > section:nth-child(3) > div:first-child {
+    flex: 1;
+}
+
+main > section:nth-child(3) h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+main > section:nth-child(3) p {
+    font-size: 18px;
+}
+
+main > section:nth-child(3) > div:last-child {
+    flex-shrink: 0;
+}
+
+main > section:nth-child(3) button {
+    background-color: white;
+    color: #c94b00;
+    border: none;
+    padding: 14px 34px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+main > section:nth-child(3) button:hover {
+    background-color: #fff0e0;
+    transform: scale(1.05);
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 30px 6% 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer > div:first-child h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 22px;
+}
+
+footer > div:first-child img {
+    border-radius: 50%;
+}
+
+footer > div:nth-child(2) ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 0;
+}
+
+footer > div:nth-child(2) li {
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+footer > div:nth-child(2) li:hover {
+    color: orange;
+}
+
+footer > div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+footer > div:last-child > div:first-child {
+    font-weight: 700;
+    font-size: 17px;
+    color: #ff9f1c;
+}
+
+footer > div:last-child h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+footer > div:last-child p {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 4px;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 786px) {
+    main > section:first-child h1 {
+        font-size: 30px;
+    }
+
+    main > section:nth-child(2) {
+        grid-template-columns: 1fr;
+    }
+
+    main > section:nth-child(3) {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    main > section:nth-child(3) h2 {
+        font-size: 26px;
+    }
+
+    footer > div:last-child {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

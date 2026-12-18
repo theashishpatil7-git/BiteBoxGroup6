@@ -1,0 +1,154 @@
+/* ========== GLOBAL ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fecea5;
+    color: #333;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ========== MAIN CARD ========== */
+main {
+    max-width: 720px;
+    margin: auto;
+}
+
+main > div {
+    background-color: white;
+    border-radius: 25px;
+    padding: 45px 45px 55px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+}
+
+/* ========== HEADING ========== */
+main h1 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    color: #c94b00;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+main h1::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #c94b00;
+    margin: 12px auto 0;
+}
+
+/* ========== FORM ========== */
+form {
+    margin-top: 30px;
+}
+
+form > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+form label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #3b211b;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="number"],
+form input[type="date"] {
+    width: 100%;
+    padding: 13px 16px;
+    font-size: 15px;
+    border: 1px solid #d8c3b0;
+    border-radius: 10px;
+    outline: none;
+    background-color: #fffaf5;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: #c94b00;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(201, 75, 0, 0.12);
+}
+
+form input::placeholder {
+    color: #b59a84;
+}
+
+/* Inline radio + label rows */
+form > div > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+form input[type="radio"] {
+    accent-color: #c94b00;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+form input[type="radio"] + label {
+    font-weight: 500;
+    font-size: 15px;
+    color: #555;
+    margin-right: 10px;
+}
+
+/* ========== REGISTER BUTTON ========== */
+form a button,
+form button {
+    width: 100%;
+    background-color: #c94b00;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+form a button:hover,
+form button:hover {
+    background-color: #a03c00;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 600px) {
+    main > div {
+        padding: 35px 25px 45px;
+    }
+
+    main h1 {
+        font-size: 26px;
+    }
+}
