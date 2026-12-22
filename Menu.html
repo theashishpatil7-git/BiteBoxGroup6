@@ -35,12 +35,27 @@
 
 
   <main class="main-container">
+    <!--Search bar-->
+    <div class="search-filter">
+    <input type="text" id="searchinput" placeholder="Search your fav dish">
+    <select id="categoryFilter">
+    <option value="all">All</option>
+    <option value="pizza">pizza</option>
+    <option value="Burgers">Burgers</option>
+    <option value="Pasta">Pasta</option>
+    <option value="Sandwich">Sandwich</option> 
+    <option value="veg">veg</option> 
+    <option value="Non veg">Non Veg</option>
+    <option value="japnese">Japnese</option>
+    </select>
+    </input>
+    </div>
 
     <!--Popular dishes-->
     <h2 class="section-title">Our Popular Dishes</h2>
     <div class="menu-cards">
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/Shawarma.jpg" alt="Pizza">
         <h3>Crispy Veg Shawarma</h3>
         <p>
@@ -53,7 +68,7 @@
         </div>
       </div>
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/SoupyMomo.avif" alt="Pizza">
         <h3>Steamed Momos</h3>
         <p>
@@ -62,11 +77,11 @@
         <p>price : <del>299</del><span class="price">199</span></p>
         <div class="btn">
           <a href="./orderprocessing.html"><button class="order-btn">Order Now</button></a>
-          <button class="add-btn">Add to Card</button>
+          <button class="add-btn" onclick="addToCart(this)">Add to Card</button>
         </div>
       </div>
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/sandwich.png" alt="Pizza">
         <h3>Club Sandwich</h3>
         <p>
@@ -79,7 +94,7 @@
         </div>
       </div>
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/Kichdi.avif" alt="Pizza">
         <h3>Bites box Kichdi</h3>
         <p>
@@ -92,7 +107,7 @@
         </div>
       </div>
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="Non veg">
         <img src="assets/images/biryani.webp" alt="Pizza">
         <h3>Dum Biryani</h3>
         <p>
@@ -105,7 +120,7 @@
         </div>
       </div>
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/cheeseCake.avif" alt="Pizza">
         <h3>Pestry</h3>
         <p> Pestry with extra choco cream.
@@ -117,9 +132,9 @@
         </div>
       </div>
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/aliopasta.avif" alt="Pizza">
-        <h3>Alio Pasta</h3>
+        <h3>Spaghty</h3>
         <p>
            Pasta with delicious mozzarella cheese.
         </p>
@@ -130,12 +145,12 @@
         </div>
       </div>
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/panner.avif" alt="Pizza">
         <h3>Panner</h3>
         <p>
           Palak paneer with green gravy.
-        </p>
+        </p> 
         <p>price : <del>299</del><span class="price">200</span></p>
         <div class="btn">
           <a href="./orderprocessing.html"><button class="order-btn">Order Now</button></a>
@@ -143,9 +158,9 @@
         </div>
       </div>
 
-      <div class="menu-card">
+      <div class="menu-card" data-category="japnese">
         <img src="assets/images/sushi.avif" alt="Pizza">
-        <h3>Cheesy Veg Pizza</h3>
+        <h3>Sushi</h3>
         <p>
           Loaded with fresh vegetables and topped with delicious mozzarella cheese.
         </p>
@@ -157,7 +172,7 @@
       </div>
 
       <!--Piza-->
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/soup.avif" alt="Pizza">
         <h3>Soup</h3>
         <p>
@@ -172,7 +187,7 @@
 
 
       <!--Burger-->
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/dosa.avif" alt="Pizza" width="250" height="180">
         <h3>Masala Dosa</h3>
         <p>
@@ -186,7 +201,7 @@
       </div>
 
       <!--Pasta-->
-      <div class="menu-card">
+      <div class="menu-card" data-category="veg">
         <img src="assets/images/pavbhaji.avif" alt="Pizza" width="250" height="180">
         <h3>Pav Bhaji</h3>
         <p>
@@ -323,6 +338,7 @@
     <p>2026 BiteBox. All Rights Reserved</p>
   </footer>
   <script src="./JS/script.js"></script>
+  <script src="./JS/SearchFilter.js"></script>
 </body>
 
 </html>
