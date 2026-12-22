@@ -57,7 +57,19 @@
         <!-- <div>
             <img src="./assets/images/banner.jpg" alt="banner" height="700" width="1200">
         </div> -->
-
+        
+       <!--Search bar-->
+       <div class="search-filter">
+       <input type="text" id="searchinput" placeholder="Search your favourite food">
+       <select id="categoryFilter">
+       <option value="all">All</option>
+       <option value="Pizza">Pizza</option>
+       <option value="Burgers">Burgers</option>
+       <option value="sandwich">sandwich</option>
+       <option value="fries">fries</option>
+       <option value="Pasta">Pasta</option>
+       </select>
+       </div>
 
         <!--Todays Featured Dishes -->
 
@@ -65,9 +77,9 @@
 
         <section class="featurede-section">
             <h2 class="section-title">Today's Featured Dishes</h2>
-            <div class="card">
+            <div class="menu-card" data-category="Pizza" >
                 <img src="./assets/images/pizzaindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Pizza</h2>
+                <h3>Pizza</h3>
                 <p>
                 <ul>
                     <li> Panir Tikka</li>
@@ -79,9 +91,9 @@
                 <p id="price">Rs.<del>499</del> / <strong>249</strong></p>
                 <button class="card-btn">Order Now</button>
             </div>
-            <div class="card">
+            <div class="menu-card" data-category="Burgers">
                 <img src="./assets/images/burgerindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Classic Burger</h2>
+                <h3>Classic Burger</h3>
                 <p>
                 <ul>
                     <li>Commercial Griddle / Flat-top Grill</li>
@@ -94,9 +106,9 @@
                 <p>Rs.<del>499</del> / <strong>249</strong></p>
                 <button class="card-btn">Order Now</button>
             </div>
-            <div class="card">
+            <div class="menu-card" data-category="fries">
                 <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
+                <h3>Fries</h3>
                 <p>
                 <ul>
                     <li>Regular Fries</li>
@@ -111,9 +123,9 @@
             </div>
 
 
-            <div class="card">
+            <div class="menu-card" data-category="Pasta">
                 <img src="./assets/images/pasta.png" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
+                <h3>Pasta</h3>
                 <p>
                 <ul>
                     <li>Regular Fries</li>
@@ -128,9 +140,9 @@
             </div>
 
 
-            <div class="card">
+            <div class="menu-card" data-category="sandwich">
                 <img src="./assets/images/sandwich.png" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
+                <h3>Sandwich</h3>
                 <p>
                 <ul>
                     <li>Regular Fries</li>
@@ -145,9 +157,9 @@
             </div>
 
 
-            <div class="card">
+            <div class="menu-card" data-category="fries">
                 <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
+                <h3>Fries</h3>
                 <p>
                 <ul>
                     <li>Regular Fries</li>
@@ -163,9 +175,9 @@
             </div>
 
 
-            <div class="card">
+            <div class="menu-card" data-category="fries">
                 <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
+                <h3>Fries</h3>
                 <p>
                 <ul>
                     <li>Regular Fries</li>
@@ -180,9 +192,9 @@
             </div>
 
 
-            <div class="card">
+            <div class="menu-card" data-category="fries">
                 <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
+                <h3>Fries</h3>
                 <p>
                 <ul>
                     <li>Regular Fries</li>
@@ -332,7 +344,7 @@
     </footer>
 
 
- <script src=""></script>
+ <script src="./JS/SearchFilter.js"></script>
    </body>
 
 </html>
