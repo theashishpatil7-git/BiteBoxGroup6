@@ -5,7 +5,7 @@ function addToCart(button) {
 
     // Getting food details from card
     let name = card.querySelector("h3").innerText;
-    let price = Number(card.querySelector(".price").innerText);
+    let price = Number(card.querySelector(".price").innerText.replace(/[^\d.]/g, ""));
     let image = card.querySelector("img").getAttribute("src");
     let description = card.querySelector("p").innerText;
 
@@ -20,7 +20,6 @@ function addToCart(button) {
             break;
         }
     }
-
 
     if (existingItem) {
         existingItem.quantity++;
@@ -50,9 +49,13 @@ function displayCart() {
 
     let cardContainer = document.querySelector(".cart-grid");
 
-    cardContainer.innerHTML = "";
-
     let subtotal = 0;
+
+    if (!cardContainer) {
+        return { cart: cart, subtotal: subtotal };
+    }
+
+    cardContainer.innerHTML = "";
 
     if (cart.length === 0) {
 
@@ -90,6 +93,8 @@ function displayCart() {
 
         cardContainer.innerHTML += `<h3>Subtotal: ${subtotal}</h3>`;
     }
+
+    return { cart: cart, subtotal: subtotal };
 }
 
 
@@ -103,7 +108,6 @@ function removeItem(index) {
 
     displayCart();
 }
-
 
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -131,10 +135,12 @@ document.addEventListener("DOMContentLoaded", function () {
     let total = subtotal + delivery + taxes - discount;
 
     // Display all calculations
-    document.getElementById("subtotal").innerText = "Rs." + subtotal.toFixed(2);
-    document.getElementById("delivery").innerText = "Rs." + delivery.toFixed(2);
-    document.getElementById("taxes").innerText = "Rs." + taxes.toFixed(2);
-    document.getElementById("discount").innerText = "Rs." + discount.toFixed(2);
-    document.getElementById("total").innerText = "Rs." + total.toFixed(2);
+    if (document.getElementById("subtotal")) {
+        document.getElementById("subtotal").innerText = "Rs." + subtotal.toFixed(2);
+        document.getElementById("delivery").innerText = "Rs." + delivery.toFixed(2);
+        document.getElementById("taxes").innerText = "Rs." + taxes.toFixed(2);
+        document.getElementById("discount").innerText = "Rs." + discount.toFixed(2);
+        document.getElementById("total").innerText = "Rs." + total.toFixed(2);
+    }
 
 });

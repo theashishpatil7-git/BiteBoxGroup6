@@ -253,6 +253,29 @@ a {
     color: #c94b00
 }
 
+/*searchbar*/
+.search-filter{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+
+}
+
+.search-filter input {
+    width: 400px;
+    outline: none;
+    padding: 20px;
+}
+
+.search-filter select {
+    padding: 12px;
+    outline: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
 /* common section style */
 main>hr {
     border: none;
